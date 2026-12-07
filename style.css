@@ -1,0 +1,47 @@
+body {
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 12px;
+    margin-bottom: 40px;
+    background-color: #FFFFFF;
+}
+
+#header {
+  width: 100%;
+}
+
+h1 {
+  color: #3286B5;
+}
+
+h2 {
+  color: #181818;
+}
+
+p {
+  font-family: sans-serif;
+}
+
+#footer {
+  padding: 20px;
+  margin-bottom: 2px;
+  text-align: center;
+}
+
+#FinalThoughts {
+  margin: 20px auto;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 20px;
+
+  background-color: #A9DCFF;
+}
+
+.imagetitle {
+  color: #6FC0F7;
+  font-size: 90%;
+}
+
+.note {
+  color: #5299C9;
+}
